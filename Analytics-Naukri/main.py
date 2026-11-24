@@ -10,6 +10,8 @@ from app.routers import analytics, content, auth
 from app.database import engine, Base
 from app.config import settings
 
+import utils.transport
+import utils.session
 # Load environment variables
 load_dotenv()
 
